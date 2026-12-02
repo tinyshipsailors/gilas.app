@@ -6,6 +6,20 @@
     <description>Gilas changelog</description>
     <language>en</language>
     <item>
+      <title>Version 1.1.0</title>
+      <description><![CDATA[<p><strong>What's New</strong></p><ul><li>Results are grouped by batch. The newest batch sits on top with an Undo button (or Edit ▸ Undo, ⌘Z) that brings the originals back; older batches fold into "Earlier"</li><li>Your results stay after you quit or update Gilas, and Restore Original and Undo keep working</li><li>Images are now resized to 1600 px on the longest side by default: still sharp on Retina screens, with files about 30% smaller. 1920 px and up are still in Settings</li><li>Optimize with Gilas from the right-click menu, or a drop on the Dock icon, always brings up the window so you can watch it work</li><li>Each row has Optimize Again, replacing Reprocess All</li><li>A tidier installer window when you open the download</li></ul><p><strong>Bug Fixes</strong></p><ul><li>AVIF and HEIC images with an odd width or height (like 1371 × 1920) now show up in browsers and on Webflow instead of appearing blank</li></ul>]]></description>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 02 Dec 2026 07:38:58 +0000</pubDate>
+      <enclosure
+        url="https://github.com/tinyshipsailors/gilas.app/releases/download/v1.1.0/Gilas-1.1.0.dmg"
+        sparkle:edSignature="H0z2xIzDnunJA3Lr9US5Mxva69gUANXlEVfPbyDbqBTYcOVmiuEnZ6zbG7hIbUeIKC9Y05j3MZKrxiqUT6zwBA=="
+        length="3795002"
+        type="application/octet-stream"
+      />
+    </item>
+    <item>
       <title>Version 1.0.1</title>
       <description><![CDATA[<p><strong>What's New</strong></p><ul><li>Gilas now keeps itself up to date. New versions are checked for automatically and installed with one click</li><li>Check for an update any time from Gilas ▸ Check for Updates… or the Check Now button in Settings ▸ About</li><li>Prefer to check yourself? Turn off "Check for updates automatically" in Settings ▸ About</li></ul>]]></description>
       <sparkle:version>2</sparkle:version>
